@@ -1,0 +1,69 @@
+.Cart {
+    margin-top: 100px;
+    width: 100%;
+}
+
+.CartHeader {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr 1fr 1fr 0.5fr;
+    align-items: center;
+    color: grey;
+    font-size: max(1vw, 12px);
+    padding: 10px 0;
+}
+
+.CartRow {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr 1fr 1fr 0.5fr;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.CartItemsItem {
+    margin: 10px;
+    color: black;
+}
+
+.CartItemsItem img {
+    width: 70px;
+    height: auto;
+}
+
+.Cart hr {
+    height: 1px;
+    background-color: #e2e2e2;
+    border: none;
+}
+
+.RemoveIcon {
+    cursor: pointer;
+}
+
+.CartBottom {
+    margin-top: 80px;
+
+}
+
+.OrderSummary {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+}
+
+.SummaryDetails {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.OrderSummary button {
+    border:none;
+    color:white;
+    background-color:#16a34a ;
+    width:max(15vw, 200px);
+    border-radius: 4px;
+    padding:12px 0px;
+    margin-bottom: 10px;
+}
+

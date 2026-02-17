@@ -1,0 +1,49 @@
+.NavBarContainer{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.NavBarLogo{
+    width:300px;
+}
+
+nav ul {
+    display:flex;
+    list-style:none;
+    gap:20px;
+    color:#49557e;
+    font-size:18px;
+    
+}
+
+.NavBarRight{
+    margin:16px;
+    display:flex;
+    gap:20px;
+}
+
+.SearchInput{
+    width:600px;
+    height:40px;
+    padding:10px;
+    border-radius: 10px;
+    border:1px solid #49557e;
+    font-size:16px;
+    position:relative;
+}
+
+.SearchIcon{
+    position:absolute;
+    top:-2px;
+    left:-8px;
+
+}
+
+@media(max-width:1050px) {
+    .NavBarLogo{
+        width:140px;
+    }
+
+    
+}

@@ -1,0 +1,34 @@
+.HeaderContent {
+    background:  linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),url(../../assets/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 35vw;
+    border-radius: 20px;
+    margin: 30px auto;
+    position: relative
+}
+
+.HeaderContents {
+    position: absolute;
+    left: 6vw;
+    bottom: 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5vw;
+    max-width: 50%;
+}
+
+.HeaderContents h2 {
+    font-weight: 500;
+    color: white;
+    font-size:max(4.5vw, 22px)
+}
+
+.HeaderContents p {
+    color: white;
+    font-size: 1vw;
+}

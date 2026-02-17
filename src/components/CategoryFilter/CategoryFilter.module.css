@@ -1,0 +1,42 @@
+.CategoryFilterContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.Category {
+    width: 120px;
+    height: 120px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.25rem;
+    cursor: pointer;
+    background: #f9fafb;
+    /* off‑white so the card stands out */
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.10);
+    border-radius: 999px;
+    /* pill‑like card */
+    border: 3px solid transparent;
+    /* light gray outline */
+    padding: 0;
+    color: #16a34a;
+}
+
+.CategoryTitle {
+    color: #262626;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+ .active {
+    border : 4px solid #0fcc54;
+    /* Green highlight */
+    background: #f0fdf4;
+    /* box-shadow: 0 4px 12px rgba(22, 163, 74, 0.3); */
+
+}
