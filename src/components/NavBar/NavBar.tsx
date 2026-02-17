@@ -1,4 +1,4 @@
-import styles from "./Navbar.module.css";
+import styles from "./NavBar.module.css";
 import logo from "../../assets/Urban_Bites_Logo.svg";
 import search from "../../assets/search_icon.png";
 import basket from "../../assets/basket_icon.png";
