@@ -1,49 +1,80 @@
-.NavBarContainer{
-    display:flex;
+.NavBarContainer {
+    display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
-.NavBarLogo{
-    width:300px;
+.NavBarLogo {
+    width: 250px;
+    /* max-width: 40%; */
 }
 
 nav ul {
-    display:flex;
-    list-style:none;
-    gap:20px;
-    color:#49557e;
-    font-size:18px;
-    
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    color: #49557e;
+    font-size: 18px;
+
 }
 
-.NavBarRight{
-    margin:16px;
-    display:flex;
-    gap:20px;
+.NavBarRight {
+    margin: 16px;
+    display: flex;
+    gap: 20px;
 }
 
-.SearchInput{
-    width:600px;
-    height:40px;
-    padding:10px;
+.SearchInput {
+    flex-grow: 1;
+    min-width: 120px;
+    height: 40px;
+    padding: 10px;
     border-radius: 10px;
-    border:1px solid #49557e;
-    font-size:16px;
-    position:relative;
+    border: 1px solid #49557e;
+    font-size: 16px;
+    position: relative;
 }
 
-.SearchIcon{
-    position:absolute;
-    top:-2px;
-    left:-8px;
+.SearchIcon {
+    position: absolute;
+    top: -2px;
+    left: -8px;
 
 }
 
 @media(max-width:1050px) {
-    .NavBarLogo{
-        width:140px;
+    .NavBarLogo {
+        width: 140px;
     }
 
-    
+    @media(max-width: 768px) {
+
+        /* tablets */
+        .SearchInput {
+            width: 60%;
+        }
+
+        .NavBarLogo {
+            width: 120px;
+        }
+
+        .NavBarRight {
+            margin: 8px;
+        }
+    }
+
+    @media(max-width: 480px) {
+
+        /* mobile */
+        .SearchInput {
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        
+    }
+
+
 }

@@ -67,3 +67,7 @@
     margin-bottom: 10px;
 }
 
+@media(max-width: 480px) {
+    .CartHeader, .CartRow { grid-template-columns: 1fr 1fr; }
+}
+

@@ -51,6 +51,8 @@ export const FoodContextProvider = ({ children }: { children: ReactNode }) => {
         return () => { ignore = true; }
     }, [])
 
+
+    // Add Price property to Recipe
     function addPricesToRecipes(foods: Recipe[]) {
         return foods?.map(food => ({
             ...food, // Spread original properties

@@ -1,5 +1,6 @@
 .FoodDisplayContainer {
     margin-top:30px;
+    max-width:1200px;
 }
 
 .FoodDisplayContainer h2 {
@@ -9,8 +10,14 @@
 
 .FoodDisplayList {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(240px, max-content));
     margin-top: 30px;
     gap:30px;
     row-gap:50px;
+    justify-content: start;
+}
+
+.FoodDisplayList > * {
+    max-width: 300px;  /* caps card width */
+    width: 100%;       /* makes card responsive */
 }
