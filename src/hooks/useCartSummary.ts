@@ -6,10 +6,10 @@ export const useCartSummary = () => {
     const { recipes } = useFoodContext();
     const { cartItem } = useCart();
 
-    let totalAmount = 0;
-    let totalItems = 0;
-
     const summary = useMemo(() => {
+        let totalAmount = 0;
+        let totalItems = 0;
+
         const items = Object.entries(cartItem).map(([id, qty]) => {
             const food = recipes.find(recipe => recipe.id === Number(id))
             if (!food) return null;

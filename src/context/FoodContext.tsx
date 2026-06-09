@@ -56,12 +56,17 @@ export const FoodContextProvider = ({ children }: { children: ReactNode }) => {
     function addPricesToRecipes(foods: Recipe[]) {
         return foods?.map(food => ({
             ...food, // Spread original properties
-            price: getRandomPrice(30, 150)
+            price: getStablePrice(food.id, 30, 150)
         }));
     }
 
-    function getRandomPrice(min: number, max: number) {
-        return Math.floor(Math.random() * (max - min + 1)) + min;
+    // Derive a stable price from the recipe id so the same dish always costs
+    // the same across reloads (the API does not provide prices).
+    function getStablePrice(id: number, min: number, max: number) {
+        const range = max - min + 1;
+        // Simple deterministic hash of the id, kept positive and within range
+        const hashed = Math.abs(Math.sin(id) * 10000);
+        return min + Math.floor(hashed % range);
     }
 
     const filteredFoods = useMemo(() => {
